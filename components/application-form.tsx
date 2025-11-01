@@ -1,10 +1,10 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
-import { LicenseTypeStep } from "./steps/license-type-step"
-import { PersonalDetailsStep } from "./steps/personal-details-step"
-import { DocumentUploadStep } from "./steps/document-upload-step"
-import { PaymentStep } from "./steps/payment-step"
+import { LicenseTypeStep } from "@/components/license-type-step"
+import { PersonalDetailsStep } from "@/components/personal-details-step"
+import { DocumentUploadStep } from "@/components/document-upload-step"
+import { PaymentStep } from "@/components/payment-step"
 import { useState } from "react"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 
